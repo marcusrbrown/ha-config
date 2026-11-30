@@ -32,7 +32,7 @@ jobs:
       - name: ⤵️ Check out code from GitHub
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
       - name: 🚀 Run Remark Lint
-        uses: 'docker://pipelinecomponents/remark-lint:latest@sha256:078de89945c94d200bb2d52737196dc27ecc07ab219da37e61dde089c498d5d5'
+        uses: 'docker://pipelinecomponents/remark-lint:latest@sha256:57d5b02fbd5b4a8f020727dfc107389bd308fe71e62ea63f919fc6c6a94949a7'
         continue-on-error: true
         with:
           args: 'remark --no-stdout --color --frail --use preset-lint-recommended .'
